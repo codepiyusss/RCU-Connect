@@ -1,0 +1,128 @@
+:root {
+  --primary-purple: #7c3aed;
+  --primary-blue: #3b82f6;
+  --primary-sky: #0ea5e9;
+
+  --bg-gradient-start: #2d1b69;
+  --bg-gradient-mid: #1e1040;
+  --bg-gradient-end: #0d0618;
+
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-blur: blur(16px);
+
+  --text-primary: #ffffff;
+  --text-secondary: #9ca3af;
+  
+  --font-heading: 'Montserrat', sans-serif;
+  --font-handwritten: 'Caveat', cursive;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background: linear-gradient(to bottom right, var(--bg-gradient-start), var(--bg-gradient-mid), var(--bg-gradient-end));
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-attachment: fixed;
+}
+
+/* Background blurred blobs */
+.ambient-blobs {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.6;
+}
+
+.blob.yellow {
+  top: -20%;
+  left: -10%;
+  width: 50vw;
+  height: 50vw;
+  background: rgba(250, 204, 21, 0.2); 
+}
+
+.blob.purple {
+  top: 40%;
+  right: -20%;
+  width: 60vw;
+  height: 60vw;
+  background: rgba(124, 58, 237, 0.2); 
+}
+
+.blob.blue {
+  bottom: -20%;
+  left: 20%;
+  width: 45vw;
+  height: 45vw;
+  background: rgba(59, 130, 246, 0.2); 
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0618;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-purple);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6d28d9;
+}
+
+/* Utilities */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+}
+
+.heading {
+  font-family: var(--font-heading);
+  font-weight: 900;
+}
+
+.handwritten {
+  font-family: var(--font-handwritten);
+  font-weight: 700;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
