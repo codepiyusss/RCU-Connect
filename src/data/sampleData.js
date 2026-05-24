@@ -2,7 +2,7 @@ export const sampleNotices = [
   {
     id: 'n1',
     title: 'Final Semester Exams Scheduled',
-    date: '2026-03-10',
+    date: '2026-05-10',
     category: 'Academic',
     snippet: 'The final semester examinations for B.Tech will commence next month.',
     body: 'Ramchandra Chandravanshi University\n\nKosiar, Jharkhand 822132\nIndia\n\nDear Students,\n\nThe final semester examinations for all B.Tech branches will commence starting from the second week of next month. All students are required to clear their dues and collect their admit cards from the administrative office.\n\nPlease ensure you follow all university guidelines during the examination period.',
@@ -14,7 +14,7 @@ export const sampleNotices = [
   {
     id: 'n2',
     title: 'Tech Fest 2026 - RCU Connect',
-    date: '2026-03-12',
+    date: '2026-06-12',
     category: 'Event',
     snippet: 'Annual Tech Fest registrations are now open. Huge prizes to be won!',
     body: 'Ramchandra Chandravanshi University\n\nKosiar, Jharkhand 822132\nIndia\n\nGet ready for the biggest technical festival of the year! RCU Connect Tech Fest 2026 is here. We are hosting hackathons, robotics competitions, and e-sports tournaments.\n\nRegistrations are open until the end of the week. Join us to showcase your innovation and win exciting prizes!',
@@ -26,7 +26,7 @@ export const sampleNotices = [
   {
     id: 'n3',
     title: 'Hostel Maintenance Schedule',
-    date: '2026-03-15',
+    date: '2026-04-15',
     category: 'Administration',
     snippet: 'Scheduled power outage for maintenance in Boys Hostel A & B.',
     body: 'Ramchandra Chandravanshi University\n\nKosiar, Jharkhand 822132\nIndia\n\nAttention Hostel Residents,\n\nThere will be a scheduled power outage on Sunday from 10:00 AM to 2:00 PM for routine maintenance in Boys Hostel Block A and Block B. Please make the necessary arrangements. Backup generators will only be available for essential services in the dining hall.',
